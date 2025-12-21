@@ -1,3 +1,3 @@
-# Rechoked-OS
-It's an OS based off of Rechoked-Kernel 
+# Reached-OS
+It's an OS based off of Reach-Kernel 
 
